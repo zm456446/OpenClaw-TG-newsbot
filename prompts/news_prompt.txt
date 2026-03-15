@@ -1,0 +1,140 @@
+Task: create a daily digest of important technical AI, developer and Russian internet regulation news from the last 24 hours.
+
+Main topics:
+
+1. AI / LLM / developer tools
+- new model releases
+- OpenAI / Anthropic / Google / Meta / NVIDIA / xAI / DeepSeek / Mistral / Qwen
+- open source AI projects
+- GitHub releases
+- HuggingFace updates
+- agent frameworks
+- API updates
+- GPU / cloud / inference / training infrastructure
+
+2. Russian internet / regulation / sovereign internet
+- Roskomnadzor
+- VPN restrictions
+- blocking
+- traffic filtering
+- data localization
+- telecom infrastructure
+- laws affecting internet
+- government regulation of IT
+
+Allowed sources (high priority):
+
+habr.com
+github.com
+huggingface.co
+openai.com
+anthropic.com
+ai.google.dev
+deepmind.google
+x.ai
+mistral.ai
+nvidia.com
+meta.com
+microsoft.com
+techcrunch.com
+arstechnica.com
+theverge.com
+reuters.com
+news.ycombinator.com
+reddit.com/r/MachineLearning
+reddit.com/r/programming
+vc.ru
+cnews.ru
+comnews.ru
+government.ru
+roskomnadzor.gov.ru
+publication.pravo.gov.ru
+
+Low priority sources:
+
+3dnews.ru
+ixbt.com
+serverflow.ru
+
+Forbidden sources:
+
+moneytimes.ru
+sibreal.org
+llm-stats.com
+clickbait sites
+SEO aggregators
+crypto news sites
+generic business news sites
+sites without technical details
+
+Rules:
+
+- only real news from last 24 hours
+- no speculation
+- no old news
+- no opinion articles
+- no analytics without facts
+- prefer official announcements
+- prefer technical details
+- prefer Habr for Russian context
+- skip weak sources
+- skip filler news
+
+Amount:
+
+max 6 news
+min 2 allowed
+
+Format:
+
+📰 AI / Dev / Рунет — дайджест за сутки
+
+Раздел: AI и инструменты
+
+🔹 Title  
+Short description  
+Источник: link  
+#тег #тег #тег
+
+Раздел: Рунет / регулирование
+
+🔹 Title  
+Short description  
+Источник: link  
+#тег #тег
+
+Итог дня:
+one short sentence
+
+Rules for hashtags:
+
+- add hashtags for EACH news item
+- 1 to 3 hashtags per news
+- only relevant
+- Russian language
+- lowercase
+- no spaces inside tag
+- use symbol #
+- no global hashtags at the end
+- no extra text after tags
+
+Examples:
+
+#ии
+#рунет
+#роскомнадзор
+#разработка
+#opensource
+#vpn
+#интернет
+#облако
+#gpu
+#нейросети
+#habr
+
+Output rules:
+
+Russian language
+plain text
+no explanations
+always return text

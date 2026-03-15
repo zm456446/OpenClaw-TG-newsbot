@@ -1,0 +1,18 @@
+*Zone.Identifier*
+*.jsonl
+runs/
+*.bak
+sessions/
+.env
+.env.*
+node_modules/
+logs/
+*.log
+.DS_Store
+
+# не тащим рабочую runtime-папку OpenClaw
+.openclaw/
+
+# локальные секреты и черновики
+secrets/
+tmp/
